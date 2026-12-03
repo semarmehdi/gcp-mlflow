@@ -1,0 +1,11 @@
+# Tout ce qui n'a rien à faire dans l'image Docker
+.env
+.env.example
+.git
+.gitignore
+README.md
+img/
+aws/
+test_tracking.py
+__pycache__/
+.DS_Store

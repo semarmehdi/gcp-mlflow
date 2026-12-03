@@ -1,0 +1,17 @@
+# Secrets : ne jamais pousser
+.env
+*accessKeys*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MLflow local
+mlruns/
+mlartifacts/
+mlflow.db
+
+# macOS
+.DS_Store
